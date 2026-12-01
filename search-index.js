@@ -6,6 +6,7 @@ const searchIndex = [
     { name: 'Consolidate EventListeners.html', path: './Blarg/ASPX and Google Gemini/Consolidate EventListeners.html' },
     { name: 'CSS Style - Dynamic Size becomes Scrolling Box.html', path: './Blarg/ASPX and Google Gemini/CSS Style - Dynamic Size becomes Scrolling Box.html' },
     { name: 'FileCabinet - Syntax Highlighting - Future Improvements.html', path: './Blarg/ASPX and Google Gemini/FileCabinet - Syntax Highlighting - Future Improvements.html' },
+    { name: 'Updating_QUIP-Emulation_Steps.html', path: './Blarg/Github/Updating_QUIP-Emulation_Steps.html' },
     { name: 'Ichabod_Oh_Ichabod_Why.html', path: './Blarg/Ichabod was a folder/Ichabod_Oh_Ichabod_Why.html' },
     { name: '01_Testing_Syntax_Highlighting_01.html', path: './Blarg/01_Testing_Syntax_Highlighting_01.html' },
     { name: '02_Testing_Syntax_Highlighting_02.html', path: './Blarg/02_Testing_Syntax_Highlighting_02.html' },
